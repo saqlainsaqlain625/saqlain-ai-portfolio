@@ -236,10 +236,35 @@
                 <div class="tab-pane fade" id="skills" role="tabpanel" aria-labelledby="skills-tab">
                   <h2 class="about-heading">Skills</h2>
                   <p class="about-lead">
-                    Core technical proficiencies across Artificial Intelligence, Machine Learning, Computer Vision, and Software Engineering.
+                    Core technical proficiencies across Agentic AI, RAG, Machine Learning, Deep Learning, Computer Vision, and full-stack software engineering.
                   </p>
 
                   <div class="row g-3 pt-2">
+                    <div class="col-sm-6">
+                      <div class="skill-group">
+                        <h3 class="skill-group-title"><i class="bi bi-diagram-3 me-2"></i>Agentic AI &amp; Automation</h3>
+                        <div class="skill-badges">
+                          <span class="skill-badge">n8n Workflow Orchestration</span>
+                          <span class="skill-badge">Multi-Tool AI Agents</span>
+                          <span class="skill-badge">REST Webhooks</span>
+                          <span class="skill-badge">Tool Calling</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="col-sm-6">
+                      <div class="skill-group">
+                        <h3 class="skill-group-title"><i class="bi bi-search me-2"></i>Retrieval-Augmented Generation (RAG)</h3>
+                        <div class="skill-badges">
+                          <span class="skill-badge">Document Loaders</span>
+                          <span class="skill-badge">Text Embeddings</span>
+                          <span class="skill-badge">Vector Stores</span>
+                          <span class="skill-badge">Semantic Search</span>
+                          <span class="skill-badge">Tavily Web Search API</span>
+                        </div>
+                      </div>
+                    </div>
+
                     <div class="col-sm-6">
                       <div class="skill-group">
                         <h3 class="skill-group-title"><i class="bi bi-robot me-2"></i>AI &amp; Machine Learning</h3>
@@ -257,6 +282,7 @@
                       <div class="skill-group">
                         <h3 class="skill-group-title"><i class="bi bi-eye me-2"></i>Deep Learning &amp; Computer Vision</h3>
                         <div class="skill-badges">
+                          <span class="skill-badge">PyTorch</span>
                           <span class="skill-badge">Neural Networks</span>
                           <span class="skill-badge">CNNs</span>
                           <span class="skill-badge">Image Preprocessing</span>
@@ -266,19 +292,24 @@
 
                     <div class="col-sm-6">
                       <div class="skill-group">
-                        <h3 class="skill-group-title"><i class="bi bi-code-slash me-2"></i>Programming &amp; Data</h3>
+                        <h3 class="skill-group-title"><i class="bi bi-window-stack me-2"></i>Frontend &amp; API Integrations</h3>
                         <div class="skill-badges">
-                          <span class="skill-badge">Python</span>
-                          <span class="skill-badge">Web Scraping</span>
-                          <span class="skill-badge">Data Analysis &amp; Validation</span>
+                          <span class="skill-badge">React</span>
+                          <span class="skill-badge">TypeScript</span>
+                          <span class="skill-badge">Tailwind CSS</span>
+                          <span class="skill-badge">Google Sheets API</span>
+                          <span class="skill-badge">Gmail Automation</span>
                         </div>
                       </div>
                     </div>
 
                     <div class="col-sm-6">
                       <div class="skill-group">
-                        <h3 class="skill-group-title"><i class="bi bi-layers me-2"></i>App &amp; Software Development</h3>
+                        <h3 class="skill-group-title"><i class="bi bi-code-slash me-2"></i>Programming, Data &amp; App Dev</h3>
                         <div class="skill-badges">
+                          <span class="skill-badge">Python</span>
+                          <span class="skill-badge">Web Scraping</span>
+                          <span class="skill-badge">Data Analysis &amp; Validation</span>
                           <span class="skill-badge">Software Engineering</span>
                           <span class="skill-badge">Flutter</span>
                           <span class="skill-badge">Firebase</span>
@@ -429,7 +460,7 @@
     </section>
 
     <!-- =========================================================================
-         PORTFOLIO SECTION (Knuford Colorlib Style: 2x2 Project Grid)
+         PORTFOLIO SECTION (Knuford Colorlib Style: Featured Card + 2x2 Grid)
          ========================================================================= -->
     <section id="portfolio" class="portfolio-section section-padding">
       <div class="container">
@@ -441,8 +472,57 @@
           </div>
         </div>
 
-        <!-- 2-Column (2x2) Project Cards Grid -->
+        <!-- Featured Project + 2-Column (2x2) Project Cards Grid -->
         <div class="row g-4">
+          <!-- Featured Project: IronPulse Fitness Gym AI Agent -->
+          <div class="col-12">
+            <div class="project-card project-card--featured">
+              <div class="project-visual-header visual-theme-5">
+                <img src="assets/project-ironpulse.jpg" alt="IronPulse Fitness Gym AI Agent" class="project-img" loading="lazy" decoding="async">
+                <div class="project-overlay">
+                  <a href="https://saqlainsaqlain625.github.io/ironpulse-fitness-guide/" target="_blank" rel="noopener noreferrer" class="btn-project-view">
+                    <i class="bi bi-box-arrow-up-right"></i> Live Demo
+                  </a>
+                  <a href="https://github.com/saqlainsaqlain625/ironpulse-fitness-guide" target="_blank" rel="noopener noreferrer" class="btn-project-view btn-project-view-secondary">
+                    <i class="bi bi-github"></i> GitHub
+                  </a>
+                </div>
+              </div>
+              <div class="project-body">
+                <span class="project-category">Agentic AI &bull; RAG &amp; Workflow Automation</span>
+                <h3 class="project-title">
+                  <a href="https://saqlainsaqlain625.github.io/ironpulse-fitness-guide/" target="_blank" rel="noopener noreferrer">IronPulse Fitness Gym AI Agent</a>
+                </h3>
+                <p class="project-description">
+                  End-to-end agentic AI gym assistant featuring a React &amp; TypeScript chat interface connected via REST webhooks to an n8n multi-tool AI agent. Integrates an unstructured RAG knowledge base, real-time member status lookups, automated free-trial bookings in Google Sheets, Gmail confirmation emails, and Tavily web fitness search.
+                </p>
+                <div class="project-tags">
+                  <span class="project-tag">n8n</span>
+                  <span class="project-tag">RAG</span>
+                  <span class="project-tag">Agentic AI</span>
+                  <span class="project-tag">React</span>
+                  <span class="project-tag">TypeScript</span>
+                  <span class="project-tag">Tailwind CSS</span>
+                  <span class="project-tag">Tavily API</span>
+                  <span class="project-tag">Google Sheets</span>
+                </div>
+                <div class="project-footer">
+                  <div class="project-footer-actions">
+                    <a href="https://saqlainsaqlain625.github.io/ironpulse-fitness-guide/" target="_blank" rel="noopener noreferrer" class="project-footer-link">
+                      Live Demo <i class="bi bi-box-arrow-up-right"></i>
+                    </a>
+                    <a href="https://github.com/saqlainsaqlain625/ironpulse-fitness-guide" target="_blank" rel="noopener noreferrer" class="project-footer-link project-footer-link-secondary">
+                      GitHub Repository <i class="bi bi-arrow-up-right"></i>
+                    </a>
+                  </div>
+                  <a href="https://github.com/saqlainsaqlain625/ironpulse-fitness-guide" target="_blank" rel="noopener noreferrer" class="project-footer-icon" title="GitHub Repository" aria-label="GitHub Repository">
+                    <i class="bi bi-github"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
           <!-- Project 1: Intario AI -->
           <div class="col-lg-6">
             <div class="project-card">
