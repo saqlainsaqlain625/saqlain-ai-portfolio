@@ -294,7 +294,6 @@ function initScrollSpy() {
     { href: '#about', el: document.querySelector('#about') },
     { href: '#services', el: document.querySelector('#services') },
     { href: '#portfolio', el: document.querySelector('#portfolio') },
-    { href: '#ai-assistant', el: document.querySelector('#ai-assistant') },
     { href: '#contact', el: document.querySelector('#contact') }
   ];
 
@@ -533,8 +532,8 @@ function initCvDownload() {
 }
 
 /**
- * 9. n8n Personal AI Assistant (Embedded Section + Floating Chat Widget)
- * Synchronized state across both views, localStorage webhook/sessionId persistence,
+ * 9. n8n Personal AI Assistant (Floating Chat Widget)
+ * Handles localStorage webhook/sessionId persistence, session message cache,
  * Markdown/bullet-point rendering, typing indicator, and resilient error handling.
  */
 function initAiAssistant() {
@@ -983,7 +982,7 @@ function initAiAssistant() {
     renderAllChats();
   }
 
-  // Bind Events on Both Embedded Section & Floating Widget
+  // Bind Events on Floating Chat Widget
   chatContainers.forEach(container => {
     const form = container.querySelector('[data-ai-form]');
     const input = container.querySelector('[data-ai-input]');
@@ -1106,18 +1105,6 @@ function initAiAssistant() {
       setWidgetOpen(false);
     }
   });
-
-  // Hide floating launcher while the embedded chat card is actively in view
-  // so it never overlaps the embedded Send button or input bar on mobile.
-  const embeddedChatCard = document.querySelector('[data-ai-chat="embedded"]');
-  if (widgetRoot && embeddedChatCard && 'IntersectionObserver' in window) {
-    const embeddedObserver = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        widgetRoot.classList.toggle('is-embedded-visible', entry.isIntersecting);
-      });
-    }, { threshold: 0.25 });
-    embeddedObserver.observe(embeddedChatCard);
-  }
 
   // Initial Render
   syncSettingsUI('', false);

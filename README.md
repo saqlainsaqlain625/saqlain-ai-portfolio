@@ -26,9 +26,8 @@ This portfolio integrates an interactive **Personal AI Assistant** powered by an
 ### Architecture & Capabilities
 - **Retrieval-Augmented Generation (RAG):** Grounded in structured profile knowledge stored in **Google Sheets** alongside an embedded **CV PDF Vector Store** for accurate retrieval of Saqlain's background, coursework, certifications, and project details.
 - **Live Web Context via Tavily Search:** Equipped with the **Tavily Search API** tool when real-time external context or verification is helpful.
-- **Embedded Section & Synchronized Floating Chat Widget:**
-  - Dedicated **"Chat with Saqlain's AI Assistant"** section (`#ai-assistant`) accessible directly from the navbar CTA button.
-  - Persistent bottom-right **Floating Chat Widget** (`Ask AI`) synced in real time with the embedded chat so conversations continue seamlessly across the page.
+- **Floating Chat Widget (`Ask AI`):**
+  - Persistent bottom-right **Ask AI** launcher button that opens an interactive pop-up chat modal/widget accessible from anywhere on the page.
 - **Session Memory & Configurable Webhook:**
   - Automatically generates and persists a per-browser `sessionId` in `localStorage` and sends `POST` requests (`{ "message", "sessionId" }`) to the n8n Production Webhook (`https://saqoo.app.n8n.cloud/webhook/saqlain-assistant`).
   - Includes an in-chat **Settings (gear)** panel to inspect, update, or reset the Webhook URL (`localStorage`-persisted) and a **Clear Chat** button to start a fresh session.
@@ -52,7 +51,7 @@ This portfolio integrates an interactive **Personal AI Assistant** powered by an
 
 | Project | Tech Stack | Highlights | Links |
 | :--- | :--- | :--- | :---: |
-| **Personal AI Agent & Portfolio** | n8n, RAG, Google Sheets, CV PDF Vector Store, Tavily API, HTML5, CSS3, Bootstrap 5, Vanilla JS | Responsive personal portfolio integrated with an embedded & floating n8n AI Assistant featuring RAG retrieval, session memory, Markdown rendering, and configurable webhook settings. | [Live Demo](https://saqlainsaqlain625.github.io/saqlain-ai-portfolio/) · [View Code](https://github.com/saqlainsaqlain625/saqlain-ai-portfolio) |
+| **Personal AI Agent & Portfolio** | n8n, RAG, Google Sheets, CV PDF Vector Store, Tavily API, HTML5, CSS3, Bootstrap 5, Vanilla JS | Responsive personal portfolio integrated with a floating n8n AI Assistant chat widget (`Ask AI`) featuring RAG retrieval, session memory, Markdown rendering, and configurable webhook settings. | [Live Demo](https://saqlainsaqlain625.github.io/saqlain-ai-portfolio/) · [View Code](https://github.com/saqlainsaqlain625/saqlain-ai-portfolio) |
 | **IronPulse Fitness Gym AI Agent** | n8n, RAG, Agentic AI, React, TypeScript, Tailwind CSS, Tavily API, Google Sheets | End-to-end agentic AI gym assistant featuring a React & TypeScript chat interface connected via REST webhooks to an n8n multi-tool AI agent with RAG knowledge retrieval, real-time member lookups, Google Sheets free-trial bookings, Gmail confirmations, and Tavily web search. | [Live Demo](https://saqlainsaqlain625.github.io/ironpulse-fitness-guide/) · [View Code](https://github.com/saqlainsaqlain625/ironpulse-fitness-guide) |
 | **Intario AI** | Flutter, Unity 6, ARCore, Decor8 AI | AI-powered interior design & 1:1 AR spatial furniture visualizer. Features interactive Before/After room redesign split sliders, procedural wall meshes, and true metric scale 3D furniture placement. | [View Code](https://github.com/saqlainsaqlain625/intario-ai) |
 | **CIBMTR Post-HCT Survival Predictions** | Python, LightGBM, XGBoost, CatBoost, Scikit-Learn | Kaggle tabular machine learning pipeline for post-transplant survival predictions, featuring robust cross-validation, equitable modeling, and feature engineering (0.6856 C-Index). | [View Code](https://github.com/saqlainsaqlain625/CIBMTR-Equity-in-post-HCT-Survival-Predictions) |
@@ -80,7 +79,7 @@ This portfolio integrates an interactive **Personal AI Assistant** powered by an
 
 - **AI Agent & Orchestration:** n8n Cloud Workflows, REST Webhooks, RAG (Google Sheets + CV PDF Vector Store), Tavily Search API
 - **Markup & Styling:** Semantic HTML5, CSS3 (dark-navy & royal-blue responsive design system), Bootstrap 5.3, Bootstrap Icons
-- **Client Scripting:** Vanilla JavaScript (ES6+, synchronized chat state, `localStorage` session/webhook persistence, safe Markdown renderer, ScrollSpy, dynamic typewriter, programmatic CV download)
+- **Client Scripting:** Vanilla JavaScript (ES6+, persistent chat state, `localStorage` session/webhook persistence, safe Markdown renderer, ScrollSpy, dynamic typewriter, programmatic CV download)
 - **Contact Form:** Web3Forms API (asynchronous fetch with client-side validation & user alerts)
 - **Deployment:** GitHub Pages (`main` branch → `https://saqlainsaqlain625.github.io/saqlain-ai-portfolio/`)
 
